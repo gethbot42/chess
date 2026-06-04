@@ -1,0 +1,4 @@
+PuzzleId,FEN,Moves,Rating,RatingDeviation,Popularity,NbPlays,Themes,GameUrl
+backrank01,6k1/5ppp/8/8/8/8/5PPP/R5K1 b - - 0 1,g8h8 a1a8,900,80,95,1000,backRankMate mateIn1,https://lichess.org/fake1
+hanging01,4k3/8/8/3n4/8/8/8/3RK3 b - - 0 1,e8e7 d1d5 e7f6,1000,80,90,800,hangingPiece,https://lichess.org/fake2
+fork01,r3k3/8/8/8/2N5/8/8/4K3 b - - 0 1,e8d7 c4b6 d7e8 b6a8,1100,80,88,700,fork,https://lichess.org/fake3
